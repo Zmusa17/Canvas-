@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sunuba Salon and Spa Rejuvenation Center — Gulberg III, Lahore</title>
+    <title>CANVAS — Gulberg III, Lahore</title>
     <meta
       name="description"
-      content="All beauty services under 1 roof — Skin, Hair, Makeup, Nails & Lashes at Sunuba Salon and Spa Rejuvenation Center in Gulberg III, Lahore."
+      content="CANVAS — Premier Hair, Beauty & Bridal Studio in Gulberg III, Lahore. Bridal & Event Makeup, Hair & Styling, Skin & Facials, and Nails & Spa."
     />
-    <meta property="og:title" content="Sunuba Salon and Spa Rejuvenation Center" />
+    <meta property="og:title" content="CANVAS — Gulberg III, Lahore" />
     <meta
       property="og:description"
-      content="All beauty services under 1 roof — Skin | Hair | Makeup | Nails | Lashes in Gulberg III, Lahore."
+      content="Premier Hair, Beauty & Bridal Studio — Gulberg III, Lahore. Book directly on WhatsApp."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -27,7 +27,7 @@
 
     <style>
       /* =====================================================================
-         Sunuba Salon and Spa Rejuvenation Center — Editorial Luxury Tokens
+         CANVAS — Editorial Luxury Tokens
          ===================================================================== */
       :root {
         --bg-cream: #FAF7F2;
@@ -160,9 +160,9 @@
 
       .brand-wordmark {
         font-family: var(--font-serif);
-        font-size: clamp(1.08rem, 4.3vw, 1.38rem);
+        font-size: clamp(1.15rem, 4.4vw, 1.45rem);
         font-weight: 500;
-        letter-spacing: 0.01em;
+        letter-spacing: 0.14em;
         color: var(--ink);
         white-space: nowrap;
         flex-shrink: 0;
@@ -212,7 +212,7 @@
         justify-content: center;
         gap: 6px;
         min-height: 40px;
-        padding: 9px 13px;
+        padding: 9px 14px;
         background-color: var(--ink);
         color: var(--bg-cream);
         font-size: 0.78rem;
@@ -279,24 +279,18 @@
       .hero-title {
         margin: 0 0 18px;
         font-family: var(--font-serif);
-        font-size: clamp(2.05rem, 7.2vw, 3.55rem);
+        font-size: clamp(2.35rem, 8.2vw, 3.85rem);
         font-weight: 500;
-        line-height: 1.12;
-        letter-spacing: -0.015em;
+        line-height: 1.08;
+        letter-spacing: 0.08em;
         color: var(--ink);
         text-wrap: balance;
-      }
-
-      .hero-title em {
-        font-style: italic;
-        font-weight: 400;
-        color: var(--gold-text);
       }
 
       .hero-subtitle {
         margin: 0 auto 30px;
         max-width: 56ch;
-        font-size: clamp(0.95rem, 2.5vw, 1.075rem);
+        font-size: clamp(0.96rem, 2.5vw, 1.1rem);
         line-height: 1.65;
         color: var(--ink-secondary);
         text-wrap: balance;
@@ -459,7 +453,7 @@
       }
 
       /* =====================================================================
-         Interactive Offers, Deals & Combos Menu
+         Interactive Services Section (Category Tabs + Inquiry Cards)
          ===================================================================== */
       .services-controls {
         display: flex;
@@ -526,7 +520,7 @@
 
       .rate-disclaimer {
         margin: 0;
-        font-size: 0.8125rem;
+        font-size: 0.84rem;
         color: var(--ink-muted);
       }
 
@@ -537,13 +531,13 @@
         color: var(--gold-text);
       }
 
-      .offers-grid {
+      .services-grid {
         display: grid;
         grid-template-columns: 1fr;
         gap: 18px;
       }
 
-      .offer-card {
+      .service-card {
         display: flex;
         flex-direction: column;
         background-color: var(--surface);
@@ -555,16 +549,16 @@
           opacity 200ms var(--ease-out);
       }
 
-      .offer-card:hover {
+      .service-card:hover {
         border-color: var(--gold-border-strong);
         transform: translateY(-2px);
       }
 
-      .offer-card[hidden] {
+      .service-card[hidden] {
         display: none;
       }
 
-      .offer-card-header {
+      .service-card-header {
         display: flex;
         flex-direction: column;
         gap: 10px;
@@ -573,7 +567,7 @@
         border-bottom: 1px solid var(--hairline);
       }
 
-      .offer-meta-line {
+      .service-meta-line {
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -583,138 +577,93 @@
         color: var(--ink-muted);
       }
 
-      .offer-category-label {
+      .service-category-label {
         color: var(--gold-text);
         font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
       }
 
-      .offer-title-row {
-        display: flex;
-        align-items: baseline;
-        justify-content: space-between;
-        gap: 12px;
-        flex-wrap: wrap;
+      .service-index {
+        font-variant-numeric: tabular-nums;
+        color: var(--gold-text);
       }
 
-      .offer-title {
+      .service-title {
         margin: 0;
         font-family: var(--font-serif);
-        font-size: 1.35rem;
+        font-size: 1.38rem;
         font-weight: 500;
         color: var(--ink);
         line-height: 1.25;
       }
 
-      .offer-price-block {
-        padding: 16px 20px 0;
+      .service-card-body {
+        padding: 20px;
+        flex: 1;
         display: flex;
         flex-direction: column;
-        gap: 4px;
+        justify-content: center;
       }
 
-      .offer-price-main {
-        display: flex;
-        align-items: baseline;
-        flex-wrap: wrap;
-        gap: 6px 10px;
-      }
-
-      .price-current {
-        font-size: 1.15rem;
-        font-weight: 600;
-        color: var(--ink);
-        line-height: 1.35;
-      }
-
-      .price-compare {
-        font-size: 0.875rem;
-        color: var(--ink-muted);
-        text-decoration: line-through;
-      }
-
-      .price-savings {
-        font-size: 0.78rem;
-        font-weight: 600;
-        color: var(--gold-text);
-      }
-
-      .price-detail-note {
+      .service-description {
         margin: 0;
-        font-size: 0.8rem;
-        color: var(--ink-muted);
-      }
-
-      .offer-services-list {
-        list-style: none;
-        margin: 14px 0 0;
-        padding: 0 20px 18px;
-        flex: 1;
-      }
-
-      .offer-service-item {
-        display: flex;
-        align-items: flex-start;
-        gap: 10px;
-        padding-block: 8px;
-        font-size: 0.925rem;
+        font-size: 0.95rem;
         color: var(--ink-secondary);
-        line-height: 1.45;
+        line-height: 1.65;
       }
 
-      .offer-service-item + .offer-service-item {
-        border-top: 1px solid var(--hairline);
-      }
-
-      .service-dash {
-        width: 10px;
-        height: 1px;
-        background-color: var(--gold);
-        margin-top: 11px;
-        flex-shrink: 0;
-      }
-
-      .offer-card-footer {
+      .service-card-footer {
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 12px;
         flex-wrap: wrap;
-        padding: 14px 20px;
+        padding: 15px 20px;
         background-color: rgba(250, 247, 242, 0.45);
         border-top: 1px solid var(--hairline);
       }
 
-      .offer-foot-note {
+      .service-foot-note {
         margin: 0;
         font-size: 0.78rem;
         color: var(--ink-muted);
       }
 
-      .card-whatsapp-link {
+      .card-whatsapp-btn {
         display: inline-flex;
         align-items: center;
-        gap: 7px;
-        font-size: 0.84rem;
-        font-weight: 600;
-        color: var(--ink);
-        padding: 6px 0;
-        border-bottom: 1px solid var(--gold);
+        justify-content: center;
+        gap: 8px;
+        min-height: 40px;
+        padding: 8px 15px;
+        background-color: var(--ink);
+        color: var(--bg-cream);
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        border-radius: var(--radius-sm);
         white-space: nowrap;
-        transition: color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+        transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
       }
 
-      .card-whatsapp-link:hover {
-        color: var(--gold-text);
-        border-bottom-color: var(--gold-text);
+      .card-whatsapp-btn:hover {
+        background-color: #302C28;
+        transform: translateY(-1px);
       }
 
-      .card-whatsapp-link svg {
+      .card-whatsapp-btn:active {
+        transform: translateY(0);
+      }
+
+      .card-whatsapp-btn svg {
         width: 14px;
         height: 14px;
+        flex-shrink: 0;
       }
 
       /* =====================================================================
-         Studio & Services Gallery (2x2 Grid)
+         Studio Gallery (2x2 Grid)
          ===================================================================== */
       .gallery-grid {
         display: grid;
@@ -788,7 +737,7 @@
         font-style: italic;
         font-size: 0.8125rem;
         color: var(--ink-muted);
-        letter-spacing: 0.01em;
+        letter-spacing: 0.02em;
       }
 
       .gallery-caption {
@@ -832,7 +781,7 @@
       .location-address {
         margin: 0 0 12px;
         font-family: var(--font-serif);
-        font-size: clamp(1.25rem, 4vw, 1.6rem);
+        font-size: clamp(1.2rem, 4vw, 1.55rem);
         font-weight: 500;
         line-height: 1.35;
         color: var(--ink);
@@ -894,6 +843,7 @@
         font-family: var(--font-serif);
         font-size: 1.15rem;
         font-weight: 500;
+        letter-spacing: 0.14em;
         color: var(--ink);
       }
 
@@ -1014,21 +964,14 @@
           flex-wrap: wrap;
         }
 
-        .offers-grid {
+        .services-grid {
           grid-template-columns: repeat(2, minmax(0, 1fr));
           gap: 22px;
         }
 
-        .offer-card-header,
-        .offer-card-footer {
-          padding-inline: 26px;
-        }
-
-        .offer-price-block {
-          padding-inline: 26px;
-        }
-
-        .offer-services-list {
+        .service-card-header,
+        .service-card-body,
+        .service-card-footer {
           padding-inline: 26px;
         }
 
@@ -1089,19 +1032,19 @@
          =================================================================== -->
     <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a href="#" class="brand-wordmark" aria-label="Sunuba Salon and Spa Rejuvenation Center Home">
-          Sunuba Salon &amp; Spa
+        <a href="#" class="brand-wordmark" aria-label="CANVAS Home">
+          CANVAS
         </a>
 
         <nav class="header-nav" aria-label="Primary">
-          <a href="#services">Offers &amp; Combos</a>
+          <a href="#services">Services</a>
           <a href="#gallery">Studio</a>
           <a href="#location">Location</a>
         </nav>
 
         <a
           class="header-cta"
-          href="https://wa.me/923089388887"
+          href="https://wa.me/923286427572"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -1126,18 +1069,16 @@
               <span class="studio-badge-ornament" aria-hidden="true"></span>
             </div>
 
-            <h1 class="hero-title" id="hero-heading">
-              Sunuba Salon &amp; Spa <em>Rejuvenation Center</em>
-            </h1>
+            <h1 class="hero-title" id="hero-heading">CANVAS</h1>
 
             <p class="hero-subtitle">
-              All beauty services under 1 roof &mdash; Skin | Hair | Makeup | Nails | Lashes.
+              Premier Hair, Beauty &amp; Bridal Studio &mdash; Gulberg III, Lahore
             </p>
 
             <div class="hero-actions">
               <a
                 class="btn btn-primary"
-                href="https://wa.me/923089388887"
+                href="https://wa.me/923286427572"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -1148,7 +1089,7 @@
               </a>
 
               <a class="btn btn-secondary" href="#services">
-                <span>View Deals &amp; Combos</span>
+                <span>Explore Services</span>
               </a>
             </div>
           </div>
@@ -1164,27 +1105,27 @@
             <div class="info-item">
               <span class="info-label">Location</span>
               <a class="info-value info-link" href="#location">
-                70, Block B1, Gulberg III, Lahore, 54000
+                House 60, B1 MM Alam Rd, Block B 1 Gulberg III, Lahore, 44000
               </a>
             </div>
 
             <div class="info-item">
               <span class="info-label">Hours</span>
-              <span class="info-value tabular">Mon&ndash;Sun: 10:30 AM &ndash; 8:00 PM</span>
+              <span class="info-value tabular">Mon&ndash;Sun: 9:00 AM &ndash; 10:00 PM</span>
             </div>
 
             <div class="info-item">
               <span class="info-label">Phone / WhatsApp</span>
-              <a class="info-value info-link tabular" href="tel:+923089388887">
-                0308 9388887
+              <a class="info-value info-link tabular" href="tel:+923286427572">
+                0328 6427572
               </a>
               <a
                 class="info-subnote info-link"
-                href="https://www.instagram.com/sunubasalon/"
+                href="https://wa.me/923286427572"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Instagram: @sunubasalon
+                Direct booking &amp; inquiries on WhatsApp
               </a>
             </div>
           </div>
@@ -1192,22 +1133,21 @@
       </section>
 
       <!-- =================================================================
-           Digital Services, Winter Deals & Signature Combos
+           Interactive Services Section
            ================================================================= -->
       <section class="section" id="services" aria-labelledby="services-heading">
         <div class="container">
           <div class="section-header">
-            <p class="section-kicker">Curated Packages</p>
-            <h2 class="section-title" id="services-heading">Winter Deals &amp; Signature Combos</h2>
+            <p class="section-kicker">Signature Services</p>
+            <h2 class="section-title" id="services-heading">Curated Studio Categories</h2>
             <p class="section-desc">
-              Filter by collection or service focus to explore our seasonal treatments and
-              all-in-one rejuvenation packages.
+              Custom packages &amp; current rates available via WhatsApp.
             </p>
           </div>
 
           <div class="services-controls">
             <div class="tabs-viewport">
-              <div class="tabs-list" role="tablist" aria-label="Filter service packages">
+              <div class="tabs-list" role="tablist" aria-label="Filter service categories">
                 <button
                   type="button"
                   class="tab-btn"
@@ -1216,29 +1156,18 @@
                   aria-selected="true"
                   data-filter="all"
                 >
-                  All Offers
+                  All Services
                 </button>
                 <button
                   type="button"
                   class="tab-btn"
                   role="tab"
-                  id="tab-winter"
+                  id="tab-bridal"
                   aria-selected="false"
                   tabindex="-1"
-                  data-filter="winter"
+                  data-filter="bridal"
                 >
-                  Winter Deals
-                </button>
-                <button
-                  type="button"
-                  class="tab-btn"
-                  role="tab"
-                  id="tab-combos"
-                  aria-selected="false"
-                  tabindex="-1"
-                  data-filter="combos"
-                >
-                  Signature Combos
+                  Bridal &amp; Event Makeup
                 </button>
                 <button
                   type="button"
@@ -1249,314 +1178,168 @@
                   tabindex="-1"
                   data-filter="hair"
                 >
-                  Hair &amp; Color
+                  Hair &amp; Styling
                 </button>
                 <button
                   type="button"
                   class="tab-btn"
                   role="tab"
-                  id="tab-skin-nails"
+                  id="tab-skin"
                   aria-selected="false"
                   tabindex="-1"
-                  data-filter="skin-nails"
+                  data-filter="skin"
                 >
-                  Skin, Nails &amp; Care
+                  Skin &amp; Facials
+                </button>
+                <button
+                  type="button"
+                  class="tab-btn"
+                  role="tab"
+                  id="tab-nails"
+                  aria-selected="false"
+                  tabindex="-1"
+                  data-filter="nails"
+                >
+                  Nails &amp; Spa
                 </button>
               </div>
             </div>
 
             <div class="menu-utility-row">
               <p class="rate-disclaimer">
-                All prices in PKR &middot; Book directly on WhatsApp to reserve your preferred slot.
+                Select a category or message us directly for tailored recommendations.
               </p>
               <p class="results-count tabular" id="results-count" aria-live="polite">
-                Showing 5 packages
+                Showing 4 categories
               </p>
             </div>
           </div>
 
-          <div class="offers-grid" id="offers-grid" role="region" aria-label="Salon offers and packages">
-            <!-- Offer 1: Winter Deal -->
-            <article class="offer-card" data-categories="all winter hair">
-              <div class="offer-card-header">
-                <div class="offer-meta-line">
-                  <span class="offer-category-label">Winter Collection</span>
-                  <span>Hair Care &amp; Styling</span>
+          <div class="services-grid" id="services-grid" role="region" aria-label="CANVAS service categories">
+            <!-- Category 1: Bridal & Event Makeup -->
+            <article class="service-card" data-categories="all bridal">
+              <div class="service-card-header">
+                <div class="service-meta-line">
+                  <span class="service-category-label">Makeup Artistry</span>
+                  <span class="service-index">01</span>
                 </div>
-                <div class="offer-title-row">
-                  <h3 class="offer-title">Winter Deal</h3>
-                </div>
+                <h3 class="service-title">Bridal &amp; Event Makeup</h3>
               </div>
 
-              <div class="offer-price-block tabular">
-                <div class="offer-price-main">
-                  <span class="price-current">Rs. 3,500 / 4,500</span>
-                </div>
-                <p class="price-detail-note">Choice of artist tier</p>
+              <div class="service-card-body">
+                <p class="service-description">
+                  Signature bridal, walima, and party makeup bookings.
+                </p>
               </div>
 
-              <ul class="offer-services-list">
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Any Haircut</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Protein Wash</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Protein Mask</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Blow Dry</span>
-                </li>
-              </ul>
-
-              <div class="offer-card-footer">
-                <p class="offer-foot-note">Nourishing cut &amp; styling ritual.</p>
+              <div class="service-card-footer">
+                <p class="service-foot-note">Tailored consultations via WhatsApp</p>
                 <a
-                  class="card-whatsapp-link"
-                  href="https://wa.me/923089388887"
+                  class="card-whatsapp-btn"
+                  href="https://wa.me/923286427572?text=Hello%20CANVAS%2C%20I%20would%20like%20to%20get%20pricing%20and%20availability%20for%20Bridal%20%26%20Event%20Makeup."
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Book on WhatsApp</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                   </svg>
+                  <span>Get Pricing on WhatsApp</span>
                 </a>
               </div>
             </article>
 
-            <!-- Offer 2: Winter Treat 1 -->
-            <article class="offer-card" data-categories="all winter skin-nails">
-              <div class="offer-card-header">
-                <div class="offer-meta-line">
-                  <span class="offer-category-label">Winter Collection</span>
-                  <span>Skin, Hands &amp; Feet</span>
+            <!-- Category 2: Hair & Styling -->
+            <article class="service-card" data-categories="all hair">
+              <div class="service-card-header">
+                <div class="service-meta-line">
+                  <span class="service-category-label">Hair Studio</span>
+                  <span class="service-index">02</span>
                 </div>
-                <div class="offer-title-row">
-                  <h3 class="offer-title">Winter Treat 1</h3>
-                </div>
+                <h3 class="service-title">Hair &amp; Styling</h3>
               </div>
 
-              <div class="offer-price-block tabular">
-                <div class="offer-price-main">
-                  <span class="price-current">Rs. 4,999</span>
-                  <span class="price-compare">Rs. 10,000</span>
-                  <span class="price-savings">50% Off</span>
-                </div>
-                <p class="price-detail-note">Discounted from Rs. 10,000</p>
+              <div class="service-card-body">
+                <p class="service-description">
+                  Cuts, coloring, keratin/protein treatments, and blowouts.
+                </p>
               </div>
 
-              <ul class="offer-services-list">
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Fruity Facial</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Whitening Face Polisher</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Fruity Manicure</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Fruity Pedicure</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Hands &amp; Feet Polisher</span>
-                </li>
-              </ul>
-
-              <div class="offer-card-footer">
-                <p class="offer-foot-note">Complete 5-step winter glow refresh.</p>
+              <div class="service-card-footer">
+                <p class="service-foot-note">Custom quotes by hair length &amp; service</p>
                 <a
-                  class="card-whatsapp-link"
-                  href="https://wa.me/923089388887"
+                  class="card-whatsapp-btn"
+                  href="https://wa.me/923286427572?text=Hello%20CANVAS%2C%20I%20would%20like%20to%20get%20pricing%20and%20availability%20for%20Hair%20%26%20Styling."
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Book on WhatsApp</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                   </svg>
+                  <span>Get Pricing on WhatsApp</span>
                 </a>
               </div>
             </article>
 
-            <!-- Offer 3: Winter Treat 2 -->
-            <article class="offer-card" data-categories="all winter hair">
-              <div class="offer-card-header">
-                <div class="offer-meta-line">
-                  <span class="offer-category-label">Winter Collection</span>
-                  <span>Color &amp; Therapy</span>
+            <!-- Category 3: Skin & Facials -->
+            <article class="service-card" data-categories="all skin">
+              <div class="service-card-header">
+                <div class="service-meta-line">
+                  <span class="service-category-label">Skin Care</span>
+                  <span class="service-index">03</span>
                 </div>
-                <div class="offer-title-row">
-                  <h3 class="offer-title">Winter Treat 2</h3>
-                </div>
+                <h3 class="service-title">Skin &amp; Facials</h3>
               </div>
 
-              <div class="offer-price-block tabular">
-                <div class="offer-price-main">
-                  <span class="price-current">Rs. 10,500 / 12,500 / 15,500 / 18,500</span>
-                </div>
-                <p class="price-detail-note">Priced by hair length</p>
+              <div class="service-card-body">
+                <p class="service-description">
+                  Rejuvenating facials, glow treatments, and skin prep.
+                </p>
               </div>
 
-              <ul class="offer-services-list">
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>One Shade Color</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Protein Treatment</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Nano Steam Therapy</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Haircut</span>
-                </li>
-              </ul>
-
-              <div class="offer-card-footer">
-                <p class="offer-foot-note">Glossy color paired with restorative therapy.</p>
+              <div class="service-card-footer">
+                <p class="service-foot-note">Personalized for your skin goals</p>
                 <a
-                  class="card-whatsapp-link"
-                  href="https://wa.me/923089388887"
+                  class="card-whatsapp-btn"
+                  href="https://wa.me/923286427572?text=Hello%20CANVAS%2C%20I%20would%20like%20to%20get%20pricing%20and%20availability%20for%20Skin%20%26%20Facials."
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Book on WhatsApp</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                   </svg>
+                  <span>Get Pricing on WhatsApp</span>
                 </a>
               </div>
             </article>
 
-            <!-- Offer 4: Combo 1 -->
-            <article class="offer-card" data-categories="all combos hair">
-              <div class="offer-card-header">
-                <div class="offer-meta-line">
-                  <span class="offer-category-label">Signature Combo</span>
-                  <span>Hair Styling</span>
+            <!-- Category 4: Nails & Spa -->
+            <article class="service-card" data-categories="all nails">
+              <div class="service-card-header">
+                <div class="service-meta-line">
+                  <span class="service-category-label">Hands, Feet &amp; Spa</span>
+                  <span class="service-index">04</span>
                 </div>
-                <div class="offer-title-row">
-                  <h3 class="offer-title">Combo 1</h3>
-                </div>
+                <h3 class="service-title">Nails &amp; Spa</h3>
               </div>
 
-              <div class="offer-price-block tabular">
-                <div class="offer-price-main">
-                  <span class="price-current">Rs. 3,500 / Rs. 4,500</span>
-                </div>
-                <p class="price-detail-note">Rs. 3,500 (Senior Artist) &middot; Rs. 4,500 (Expert)</p>
+              <div class="service-card-body">
+                <p class="service-description">
+                  Manicures, pedicures, and relaxing self-care packages.
+                </p>
               </div>
 
-              <ul class="offer-services-list">
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Trendy Haircut</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Protein Hair Wash</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Deep Hair Conditioning</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Volumized Blow Dry</span>
-                </li>
-              </ul>
-
-              <div class="offer-card-footer">
-                <p class="offer-foot-note">Precision cut with deep moisture finish.</p>
+              <div class="service-card-footer">
+                <p class="service-foot-note">Individual treatments &amp; spa pairings</p>
                 <a
-                  class="card-whatsapp-link"
-                  href="https://wa.me/923089388887"
+                  class="card-whatsapp-btn"
+                  href="https://wa.me/923286427572?text=Hello%20CANVAS%2C%20I%20would%20like%20to%20get%20pricing%20and%20availability%20for%20Nails%20%26%20Spa."
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Book on WhatsApp</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
                   </svg>
-                </a>
-              </div>
-            </article>
-
-            <!-- Offer 5: Combo 2 -->
-            <article class="offer-card" data-categories="all combos skin-nails">
-              <div class="offer-card-header">
-                <div class="offer-meta-line">
-                  <span class="offer-category-label">Signature Combo</span>
-                  <span>Skin, Hands &amp; Feet</span>
-                </div>
-                <div class="offer-title-row">
-                  <h3 class="offer-title">Combo 2</h3>
-                </div>
-              </div>
-
-              <div class="offer-price-block tabular">
-                <div class="offer-price-main">
-                  <span class="price-current">Rs. 7,500</span>
-                </div>
-                <p class="price-detail-note">Complete 5-service rejuvenation combo</p>
-              </div>
-
-              <ul class="offer-services-list">
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Basic Skin Glow Facial</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Whitening Face Polisher</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Basic Manicure</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Basic Pedicure</span>
-                </li>
-                <li class="offer-service-item">
-                  <span class="service-dash" aria-hidden="true"></span>
-                  <span>Hands &amp; Feet Polisher</span>
-                </li>
-              </ul>
-
-              <div class="offer-card-footer">
-                <p class="offer-foot-note">Head-to-toe glow in one relaxed visit.</p>
-                <a
-                  class="card-whatsapp-link"
-                  href="https://wa.me/923089388887"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>Book on WhatsApp</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
-                  </svg>
+                  <span>Get Pricing on WhatsApp</span>
                 </a>
               </div>
             </article>
@@ -1565,64 +1348,24 @@
       </section>
 
       <!-- =================================================================
-           Studio & Rejuvenation Gallery (2x2 Grid)
+           Studio Gallery (2x2 Grid)
            ================================================================= -->
       <section class="section" id="gallery" aria-labelledby="gallery-heading">
         <div class="container">
           <div class="section-header">
-            <p class="section-kicker">All Under One Roof</p>
-            <h2 class="section-title" id="gallery-heading">Inside Sunuba Salon &amp; Spa</h2>
+            <p class="section-kicker">The Studio</p>
+            <h2 class="section-title" id="gallery-heading">Inside CANVAS</h2>
             <p class="section-desc">
-              Dedicated spaces for Skin, Hair, Makeup, Nails, and Lashes &mdash; ready to feature
-              real transformations and studio photography.
+              A calm, luxury setting off MM Alam Road dedicated to Bridal &amp; Event Makeup,
+              Hair &amp; Styling, Skin &amp; Facials, and Nails &amp; Spa.
             </p>
           </div>
 
           <div class="gallery-grid">
-            <!-- Frame 1: Skin & Spa Rejuvenation -->
+            <!-- Frame 1: Bridal & Event Makeup -->
             <figure class="gallery-card">
               <div class="gallery-frame">
-                <!-- Drop in real photo: <img src="skin-spa.jpg" alt="Skin and Spa Rejuvenation at Sunuba Salon and Spa" class="gallery-photo" /> -->
-                <div class="gallery-placeholder" aria-hidden="true">
-                  <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
-                    <path d="M32 52V20" />
-                    <path d="M32 42C22 40 18 32 20 24C27 26 31 32 32 42Z" />
-                    <path d="M32 34C42 32 46 24 44 16C37 18 33 24 32 34Z" stroke-opacity="0.65" />
-                    <line x1="22" y1="52" x2="42" y2="52" />
-                  </svg>
-                  <span class="gallery-slot-hint">Sunuba Studio</span>
-                </div>
-              </div>
-              <figcaption class="gallery-caption">
-                <span class="gallery-caption-title">Skin &amp; Spa Care</span>
-                <span class="gallery-caption-num">01</span>
-              </figcaption>
-            </figure>
-
-            <!-- Frame 2: Hair & Color Studio -->
-            <figure class="gallery-card">
-              <div class="gallery-frame">
-                <!-- Drop in real photo: <img src="hair-color.jpg" alt="Hair and Color at Sunuba Salon and Spa" class="gallery-photo" /> -->
-                <div class="gallery-placeholder" aria-hidden="true">
-                  <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
-                    <path d="M16 48C21 36 27 28 32 14C37 28 43 36 48 48" />
-                    <path d="M19 36C25 32 39 32 45 36" stroke-opacity="0.6" />
-                    <path d="M22 44C28 39 36 39 42 44" stroke-opacity="0.6" />
-                    <circle cx="32" cy="14" r="2.2" fill="currentColor" stroke="none" />
-                  </svg>
-                  <span class="gallery-slot-hint">Sunuba Studio</span>
-                </div>
-              </div>
-              <figcaption class="gallery-caption">
-                <span class="gallery-caption-title">Hair &amp; Color</span>
-                <span class="gallery-caption-num">02</span>
-              </figcaption>
-            </figure>
-
-            <!-- Frame 3: Makeup & Lashes -->
-            <figure class="gallery-card">
-              <div class="gallery-frame">
-                <!-- Drop in real photo: <img src="makeup-lashes.jpg" alt="Makeup and Lashes at Sunuba Salon and Spa" class="gallery-photo" /> -->
+                <!-- Drop in real photo: <img src="bridal-makeup.jpg" alt="Bridal and Event Makeup at CANVAS Lahore" class="gallery-photo" /> -->
                 <div class="gallery-placeholder" aria-hidden="true">
                   <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
                     <ellipse cx="32" cy="30" rx="15" ry="20" />
@@ -1631,19 +1374,59 @@
                     <line x1="22" y1="56" x2="42" y2="56" />
                     <path d="M26 24C28.5 21.5 31.5 20.5 34.5 21" stroke-opacity="0.7" />
                   </svg>
-                  <span class="gallery-slot-hint">Sunuba Studio</span>
+                  <span class="gallery-slot-hint">CANVAS Studio</span>
                 </div>
               </div>
               <figcaption class="gallery-caption">
-                <span class="gallery-caption-title">Makeup &amp; Lashes</span>
+                <span class="gallery-caption-title">Bridal &amp; Event Makeup</span>
+                <span class="gallery-caption-num">01</span>
+              </figcaption>
+            </figure>
+
+            <!-- Frame 2: Hair & Styling -->
+            <figure class="gallery-card">
+              <div class="gallery-frame">
+                <!-- Drop in real photo: <img src="hair-styling.jpg" alt="Hair and Styling at CANVAS Lahore" class="gallery-photo" /> -->
+                <div class="gallery-placeholder" aria-hidden="true">
+                  <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <path d="M16 48C21 36 27 28 32 14C37 28 43 36 48 48" />
+                    <path d="M19 36C25 32 39 32 45 36" stroke-opacity="0.6" />
+                    <path d="M22 44C28 39 36 39 42 44" stroke-opacity="0.6" />
+                    <circle cx="32" cy="14" r="2.2" fill="currentColor" stroke="none" />
+                  </svg>
+                  <span class="gallery-slot-hint">CANVAS Studio</span>
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-caption-title">Hair &amp; Styling</span>
+                <span class="gallery-caption-num">02</span>
+              </figcaption>
+            </figure>
+
+            <!-- Frame 3: Skin & Facials -->
+            <figure class="gallery-card">
+              <div class="gallery-frame">
+                <!-- Drop in real photo: <img src="skin-facials.jpg" alt="Skin and Facials at CANVAS Lahore" class="gallery-photo" /> -->
+                <div class="gallery-placeholder" aria-hidden="true">
+                  <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <path d="M32 52V20" />
+                    <path d="M32 42C22 40 18 32 20 24C27 26 31 32 32 42Z" />
+                    <path d="M32 34C42 32 46 24 44 16C37 18 33 24 32 34Z" stroke-opacity="0.65" />
+                    <line x1="22" y1="52" x2="42" y2="52" />
+                  </svg>
+                  <span class="gallery-slot-hint">CANVAS Studio</span>
+                </div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-caption-title">Skin &amp; Facials</span>
                 <span class="gallery-caption-num">03</span>
               </figcaption>
             </figure>
 
-            <!-- Frame 4: Nails & Finishing -->
+            <!-- Frame 4: Nails & Spa -->
             <figure class="gallery-card">
               <div class="gallery-frame">
-                <!-- Drop in real photo: <img src="nails-care.jpg" alt="Manicure and Pedicure at Sunuba Salon and Spa" class="gallery-photo" /> -->
+                <!-- Drop in real photo: <img src="nails-spa.jpg" alt="Nails and Spa at CANVAS Lahore" class="gallery-photo" /> -->
                 <div class="gallery-placeholder" aria-hidden="true">
                   <svg class="gallery-motif" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M14 54V28C14 17 22 10 32 10C42 10 50 17 50 28V54" />
@@ -1651,11 +1434,11 @@
                     <path d="M32 25L34.2 30.2L39.5 32L34.2 33.8L32 39L29.8 33.8L24.5 32L29.8 30.2L32 25Z" />
                     <line x1="10" y1="54" x2="54" y2="54" />
                   </svg>
-                  <span class="gallery-slot-hint">Sunuba Studio</span>
+                  <span class="gallery-slot-hint">CANVAS Studio</span>
                 </div>
               </div>
               <figcaption class="gallery-caption">
-                <span class="gallery-caption-title">Nails &amp; Mani-Pedi</span>
+                <span class="gallery-caption-title">Nails &amp; Spa</span>
                 <span class="gallery-caption-num">04</span>
               </figcaption>
             </figure>
@@ -1670,34 +1453,23 @@
         <div class="container">
           <div class="location-card">
             <div>
-              <p class="section-kicker">Visit Sunuba</p>
+              <p class="section-kicker">Visit CANVAS</p>
               <h2 class="section-title" id="location-heading">Gulberg III, Lahore</h2>
               <address class="location-address">
-                70, Block B1, Gulberg III, Lahore, 54000
+                House 60, B1 MM Alam Rd, Block B 1 Gulberg III, Lahore, 44000
               </address>
               <p class="location-note">
-                Experience complete Skin, Hair, Makeup, Nails, and Lashes care under one roof.
-                Message us on WhatsApp or call to confirm your appointment.
+                Premier Hair, Beauty &amp; Bridal Studio in the heart of Gulberg III. Message us
+                on WhatsApp or call to inquire about custom packages and book your appointment.
               </p>
               <div class="location-meta">
                 <span>
                   <strong>Hours:</strong>
-                  <span class="tabular">Mon&ndash;Sun: 10:30 AM &ndash; 8:00 PM</span>
+                  <span class="tabular">Mon&ndash;Sun: 9:00 AM &ndash; 10:00 PM</span>
                 </span>
                 <span>
                   <strong>Phone / WhatsApp:</strong>
-                  <a class="info-link tabular" href="tel:+923089388887">0308 9388887</a>
-                </span>
-                <span>
-                  <strong>Instagram:</strong>
-                  <a
-                    class="info-link"
-                    href="https://www.instagram.com/sunubasalon/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    @sunubasalon
-                  </a>
+                  <a class="info-link tabular" href="tel:+923286427572">0328 6427572</a>
                 </span>
               </div>
             </div>
@@ -1705,7 +1477,7 @@
             <div class="location-actions">
               <a
                 class="btn btn-primary"
-                href="https://wa.me/923089388887"
+                href="https://wa.me/923286427572"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -1717,7 +1489,7 @@
 
               <a
                 class="btn btn-secondary"
-                href="https://maps.app.goo.gl/ZUc1uU4rACv6TNhL8"
+                href="https://maps.app.goo.gl/iPgzoGjmq9AcDcde8"
                 target="_blank"
                 rel="noopener"
               >
@@ -1728,11 +1500,11 @@
                 <span>Get Directions</span>
               </a>
 
-              <a class="btn btn-secondary tabular" href="tel:+923089388887">
+              <a class="btn btn-secondary tabular" href="tel:+923286427572">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg>
-                <span>Call 0308 9388887</span>
+                <span>Call 0328 6427572</span>
               </a>
             </div>
           </div>
@@ -1746,32 +1518,24 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-top">
-          <span class="footer-brand">Sunuba Salon and Spa Rejuvenation Center</span>
+          <span class="footer-brand">CANVAS</span>
           <div class="footer-links">
-            <a href="#services">Offers &amp; Combos</a>
+            <a href="#services">Services</a>
             <span class="footer-sep" aria-hidden="true">&middot;</span>
             <a href="#gallery">Studio</a>
             <span class="footer-sep" aria-hidden="true">&middot;</span>
             <a
-              href="https://maps.app.goo.gl/ZUc1uU4rACv6TNhL8"
+              href="https://maps.app.goo.gl/iPgzoGjmq9AcDcde8"
               target="_blank"
               rel="noopener"
             >
               Google Maps
             </a>
             <span class="footer-sep" aria-hidden="true">&middot;</span>
-            <a
-              href="https://www.instagram.com/sunubasalon/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Instagram
-            </a>
-            <span class="footer-sep" aria-hidden="true">&middot;</span>
-            <a href="tel:+923089388887" class="tabular">0308 9388887</a>
+            <a href="tel:+923286427572" class="tabular">0328 6427572</a>
             <span class="footer-sep" aria-hidden="true">&middot;</span>
             <a
-              href="https://wa.me/923089388887"
+              href="https://wa.me/923286427572"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -1781,8 +1545,8 @@
         </div>
 
         <p class="footer-credit">
-          &copy; <span id="current-year">2026</span> Sunuba Salon and Spa Rejuvenation Center
-          &mdash; 70, Block B1, Gulberg III, Lahore, 54000.
+          &copy; <span id="current-year">2026</span> CANVAS &mdash; House 60, B1 MM Alam Rd,
+          Block B 1 Gulberg III, Lahore, 44000.
         </p>
       </div>
     </footer>
@@ -1794,7 +1558,7 @@
       (function () {
         const header = document.getElementById('site-header');
         const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-        const cards = Array.from(document.querySelectorAll('.offer-card'));
+        const cards = Array.from(document.querySelectorAll('.service-card'));
         const resultsCount = document.getElementById('results-count');
         const yearEl = document.getElementById('current-year');
 
@@ -1828,7 +1592,7 @@
 
           if (resultsCount) {
             resultsCount.textContent =
-              'Showing ' + visibleCount + (visibleCount === 1 ? ' package' : ' packages');
+              'Showing ' + visibleCount + (visibleCount === 1 ? ' category' : ' categories');
           }
         }
 
